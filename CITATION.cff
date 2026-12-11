@@ -1,0 +1,22 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Analysis code and data for low-frequency fungal associations and ecological specialization in tropical epiphytic orchids"
+type: software
+authors:
+  - family-names: Tuczapski
+    given-names: Piotr
+    affiliation: University of Georgia
+version: 1.0.0
+repository-code: "https://github.com/ptuczapski/Lepanthes-fungal-specialization"
+license: MIT
+abstract: "R scripts and processed analytical datasets supporting the investigation of fungal partner sharing, ecological specialization, and the effects of association recurrence in four co-occurring tropical epiphytic Lepanthes species."
+keywords:
+  - Lepanthes
+  - Orchidaceae
+  - fungal communities
+  - ecological specialization
+  - interaction networks
+  - recurrence filtering
+  - Tulasnellaceae
+  - phylogenetic specialization
