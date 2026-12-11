@@ -66,8 +66,10 @@ Repository prepared for the manuscript above. Confirm the complete author list, 
 
 The uploaded original scripts were inspected and adapted for portable paths and execution. Random seeds and analytical logic were preserved; script 02 now exports a missing paired-summary table and a diagnostic from the existing randomizations. The four original analytical inputs and an R runtime were not available in the review environment; the complete pipeline has not been rerun. Before release, execute the driver with the original inputs, compare outputs against the manuscript's final tables, and retain the session information. See [REVIEW_NOTES.md](REVIEW_NOTES.md).
 
-The R scripts and associated analysis code are distributed under the MIT License (see LICENSE).
+## License
 
-The original analytical datasets provided in the data/ directory are distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+The R scripts and associated analysis code are distributed under the MIT License (see [LICENSE](LICENSE)). The MIT License does not apply to the datasets.
+
+The original analytical datasets provided in the `data/` directory are distributed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 Users are requested to cite this repository and the associated research article when using the code or data.
