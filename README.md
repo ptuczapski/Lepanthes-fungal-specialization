@@ -8,7 +8,7 @@ This repository reconstructs quantitative orchid–fungal interaction networks f
 
 - R (the manuscript reports R 4.3.2 for ASV processing; use the original statistical-analysis R and package versions recorded in the original `sessionInfo.txt` files where available).
 - R packages: `bipartite`, `ggplot2`, `ape`, `picante`.
-- Four input files described in [data/README.md](data/README.md). The inputs are not included in this code package. The feature table must be the final quality-filtered dataset used in the manuscript, not an unfiltered sequencing count table.
+- - Four analytical input files are provided in the [data](data/) directory and described in [data/README.md](data/README.md). The ASV feature table represents the final quality-filtered dataset used in the manuscript.
 
 Install missing packages if necessary:
 
