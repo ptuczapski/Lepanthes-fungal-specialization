@@ -1,6 +1,6 @@
 # Required analytical inputs
 
-Supply these original files in this directory. They are not bundled with the code. Record the data repository/accession in the root README before release.
+This directory contains the four processed analytical input files required to reproduce the statistical analyses described in the accompanying manuscript. These files correspond to the final analytical dataset and are used directly by the R scripts provided in the repository.
 
 | File | Format and requirements |
 |---|---|
