@@ -12,3 +12,9 @@ This directory contains the four processed analytical input files required to re
 Expected aligned dataset: 404 orchid individuals × 6,543 ASVs, 11,416 presence/absence occurrence records, species sample sizes 73/180/49/102 (cribbii/falx-bellica/mentosa/monteverdensis), 35 phorophytes. All 404 individuals are retained for the Tulasnellaceae subset, including those with no detected family members.
 
 The precision of geographic coordinates in metadata has been reduced to prevent misuse and for species protection. 
+
+The R scripts and associated analysis code are distributed under the MIT License (see LICENSE).
+
+The original analytical datasets provided in the data/ directory are distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Users are requested to cite this repository and the associated research article when using the code or data.
